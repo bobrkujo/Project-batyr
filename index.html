@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bloom Coffee</title>
+
+    <meta name="description" content="Brew & Bloom — уютная кофейня, где каждая чашка вдохновляет.">
+    <meta name="keywords" content="кофейня, кофе, латте, капучино, Алматы, Brew & Bloom">
+    <meta name="author" content="Батырхан Кобландиев">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="coffee-cup"></div>
+    </div>
+
+    <header id="header">
+    <nav>
+        <div class="logo">Brew & Bloom</div>
+
+        <ul class="nav-links" id="navLinks" role="menubar" aria-label="Главная навигация">
+            <li role="none"><a role="menuitem" href="#hero">Главная</a></li>
+            <li role="none"><a role="menuitem" href="#about">О нас</a></li>
+            <li role="none"><a role="menuitem" href="#menu">Меню</a></li>
+            <li role="none"><a role="menuitem" href="#contact">Контакты</a></li>
+        </ul>
+
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-bg" id="heroBg"></div>
+            <div class="hero-content">
+                <h1>
+                    <span class="typewriter" id="typewriter" aria-hidden="true"></span>
+                </h1>
+                <p>Каждая чашка — это искусство. Каждый момент — это вдохновение.</p>
+                <button class="cta-button" id="ctaButton">Узнать больше</button>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-content" data-animate>
+                <h2 class="section-title">Наша философия</h2>
+                <div class="about-grid">
+                    <article class="about-card">
+                        <img src="img/about-card1.png" alt="Качество" class="card-img full-cover">
+                        <div class="about-card-content">
+                            <h3>Качество</h3>
+                            <p>Мы используем только лучшие сорта кофе со всего мира, обжаренные с любовью.</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <img src="img/about-card2.png" alt="Устойчивость" class="card-img full-cover">
+                        <div class="about-card-content">
+                            <h3>Устойчивость</h3>
+                            <p>Мы заботимся о планете и поддерживаем экологичные методы производства.</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <img src="img/about-card3.png" alt="Страсть" class="card-img full-cover">
+                        <div class="about-card-content">
+                            <h3>Страсть</h3>
+                            <p>Каждая чашка создаётся с душой и вниманием к деталям.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="counter-section">
+                    <div class="counter-item">
+                        <div class="counter-number" data-count="15000">0</div>
+                        <div class="counter-label">Чашек сварено</div>
+                    </div>
+                    <div class="counter-item">
+                        <div class="counter-number" data-count="500">0</div>
+                        <div class="counter-label">Счастливых гостей</div>
+                    </div>
+                    <div class="counter-item">
+                        <div class="counter-number" data-count="25">0</div>
+                        <div class="counter-label">Сортов кофе</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="section-content" data-animate>
+                <h2 class="section-title">Наше меню</h2>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <img src="img/ecspresso imba.png" alt="Эспрессо" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Эспрессо</h3>
+                            <p>Классический крепкий кофе с насыщенным вкусом</p>
+                            <div class="menu-price">350 ₸</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="img/kapuchino imba.png" alt="Капучино" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Капучино</h3>
+                            <p>Идеальное сочетание эспрессо и молочной пены</p>
+                            <div class="menu-price">550 ₸</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="img/latte kaif.png" alt="Латте" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Латте</h3>
+                            <p>Нежный кофе с большим количеством молока</p>
+                            <div class="menu-price">600 ₸</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="img/ice latte.jpg" alt="Айс-кофе" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Айс-кофе</h3>
+                            <p>Освежающий холодный кофе для жаркого дня</p>
+                            <div class="menu-price">650 ₸</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="img/kruasan2.jpg" alt="Круассан" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Круассан</h3>
+                            <p>Свежая выпечка с нежным масляным ароматом</p>
+                            <div class="menu-price">1 200 ₸</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="img/Tiramisu.jpg" alt="Тирамису" class="card-img full-cover">
+                        <div class="menu-info">
+                            <h3>Тирамису</h3>
+                            <p>Лёгкий десерт с кофе и маскарпоне</p>
+                            <div class="menu-price">1 800 ₸</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-content" data-animate>
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <div class="contact-content">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label>Имя</label>
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Сообщение</label>
+                            <textarea placeholder="Расскажите нам что-нибудь..." required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#hero">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#menu">Меню</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <p>&copy; 2025 Brew & Bloom Coffee. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Закрыть">&times;</button>
+            <h2>Забронировать столик</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <div class="form-group">
+                    <label>Дата и время</label>
+                    <input type="datetime-local" required>
+                </div>
+                <button type="submit" class="cta-button">Забронировать</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
